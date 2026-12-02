@@ -6,6 +6,7 @@ import Random from './Random'
 import Form from './Form'
 import Shop from './Shop'
 import Product from './Product'
+import Cart from './Cart'
 
 // Imports liés à MUI 
 import AppBar from '@mui/material/AppBar';
@@ -72,7 +73,7 @@ function App() {
               <Link to="/form"><Typography variant="h6" component="div" sx={{ flexGrow: 1, marginRight: 1.5 }}>Form</Typography></Link> 
               <Link to="/list"><Typography variant="h6" component="div" sx={{ flexGrow: 1, marginRight: 1.5 }}>List</Typography></Link> 
               <Link to="/shop"><Typography variant="h6" component="div" sx={{ flexGrow: 1, marginRight: 1.5 }}>Shop</Typography></Link>
-              <img src={cartLogo} style={{ width: "30px", marginLeft: "1rem" }} />
+              <Link to="/cart"><img src={cartLogo} style={{ width: "30px", marginLeft: "1rem" }} /></ Link>
               <p>{cart ? cart.length : 0}</p>
 
             </Toolbar>
@@ -87,6 +88,7 @@ function App() {
           <Route path="/random" element={<Random />} />
           <Route path="/form" element={<Form />} />
           <Route path="/shop" element={<Shop />} />
+          <Route path="/cart" element={<Cart />} />
 
           {/* Route dynamique pour la page individuelle d'un produit */}
           <Route path="/product/:id" element={<Product />} />
