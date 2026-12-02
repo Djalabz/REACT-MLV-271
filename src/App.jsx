@@ -26,9 +26,17 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 
 // TO DO : 
 
-// Protéger les routes : créer un component qui viendra vérifier la validité du access JWT token en entourant les routes concernées
+// Faire fonctionner l'ajout au panier à la fois coté front et coté back :
 
-// Utiliser les omponents MUI (ou mieux)pour la Navbar 
+// 1 - Que le click d'ajout au panier soit effectif  
+// 2 - Créer la page Cart.jsx dans notre app React (Sur cette page on veut la liste des articles et le prix total, 
+// sinon on affiche que le panier est vide)
+// 3 - Créer la route qui correspond à un ajout au panier coté Node (optionnel on peut passer par le LS)
+// 4 - Coté BDD on ait bien une table qui correspond au paniers du user // Ou passer seulement par le LS 
+
+// Page profil : Avatar, username, email et description avec posssibilité de modifier les infos 
+
+// Protéger les routes : créer un component qui viendra vérifier la validité du access JWT token en entourant les routes concernées
 
 // Page produit : proposer un "rating" + commentaires pour chaque produit
 
